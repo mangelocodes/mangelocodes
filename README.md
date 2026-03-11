@@ -1,4 +1,4 @@
-# Hi, I'n Michael
+# Hi, I'm Michael
 
 U.S. Navy veteran transitioning into IT infrastructure and system administration.
 
