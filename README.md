@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'n Michael
 
-<!--
-**mangelocodes/mangelocodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+U.S. Navy veteran transitioning into IT infrastructure and system administration.
 
-Here are some ideas to get you started:
+## Background
+- Diagnosing complex electronic systems
+- Preventative maintenance and troubleshooting
+- Technical instruction and training
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Windows adminstration
+- Networking fundamentals
+- PowerShell
+- Virtualization
+
+## Purpose of This Github
+This GitHub documents my hands-on labs, technical notes, and learning projects as I transition into IT.
